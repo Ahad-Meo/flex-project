@@ -1,0 +1,9 @@
+/* Arrows ka background transparent aur color change */
+.splide__arrow {
+  background: #f0b100 !important; /* background remove */
+  color: red !important; /* arrow ka color (red example) */
+  font-size: 20px !important; /* size change karne ke liye */
+
+}
+
+
